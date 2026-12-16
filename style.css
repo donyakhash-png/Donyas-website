@@ -10,6 +10,43 @@ h1 {
 
 h1 {
 	font-family: Baskerville, "Palatino Linotype";
+	<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: pink;
+  padding: 18px 0;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.navbar a {
+  color: #333;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.navbar a:hover {
+  background-color: yellow;
+}
+
+.content {
+  margin-top: 100px;
+  padding: 20px;
+}
+</style>
+
 }
 
 h1 {
