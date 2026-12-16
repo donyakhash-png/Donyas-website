@@ -1,5 +1,4 @@
-@charset "utf-8";
-@import url("img.css");
+
 
 body {
 	background-color: cornsilk;
@@ -10,7 +9,7 @@ h1 {
 }
 
 h1 {
-	font-family: Baskerville, "Palatino Linotype"
+	font-family: Baskerville, "Palatino Linotype";
 }
 
 h1 {
