@@ -10,7 +10,7 @@ h1 {
 
 h1 {
 	font-family: Baskerville, "Palatino Linotype";
-	<style>
+	}
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -45,9 +45,7 @@ body {
   margin-top: 100px;
   padding: 20px;
 }
-</style>
 
-}
 
 h1 {
 	color:hotpink;
